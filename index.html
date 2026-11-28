@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Arushi Kumari | Portfolio</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f8f9ff;
+            color: #222;
+            transition: 0.3s;
+        }
+
+        /* Navigation */
+
+        header {
+            background: #17177a;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        header h2 {
+            color: white;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            color: #c5b5ff;
+        }
+
+        /* Common Sections */
+
+        section {
+            padding: 75px 10%;
+            text-align: center;
+        }
+
+        h2 {
+            color: #17177a;
+            margin-bottom: 25px;
+            font-size: 30px;
+        }
+
+        /* Home */
+
+        #home {
+            min-height: 500px;
+            background: linear-gradient(135deg, #e4e7ff, #d9caff);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        #home h1 {
+            font-size: 45px;
+            color: #17177a;
+            margin-bottom: 15px;
+        }
+
+        #home p {
+            font-size: 19px;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            background: #17177a;
+            color: white;
+            padding: 13px 25px;
+            border-radius: 8px;
+            text-decoration: none;
+            display: inline-block;
+            margin: 8px;
+        }
+
+        .btn:hover {
+            background: #5045a8;
+            transform: translateY(-3px);
+        }
+
+        /* About */
+
+        #about {
+            background: white;
+        }
+
+        #about p {
+            max-width: 750px;
+            margin: auto;
+            line-height: 1.8;
+            font-size: 17px;
+        }
+
+        /* Skills */
+
+        #skills {
+            background: #f1f1ff;
+        }
+
+        .skill-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .skill-card {
+            background: white;
+            padding: 25px;
+            width: 180px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px #00000015;
+            transition: 0.3s;
+        }
+
+        .skill-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 5px 18px #999;
+        }
+
+        .skill-card h3 {
+            color: #17177a;
+        }
+
+        /* Projects */
+
+        #projects {
+            background: white;
+        }
+
+        .project-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .project-card {
+            background: #f1f1ff;
+            padding: 25px;
+            width: 280px;
+            border-radius: 12px;
+            line-height: 1.6;
+        }
+
+        .project-card h3 {
+            color: #17177a;
+            margin-bottom: 10px;
+        }
+
+        /* Contact */
+
+        #contact {
+            background: #f1f1ff;
+        }
+
+        form {
+            max-width: 500px;
+            margin: auto;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 13px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 7px;
+            font-size: 15px;
+        }
+
+        textarea {
+            height: 120px;
+        }
+
+        button {
+            background: #17177a;
+            color: white;
+            border: none;
+            padding: 13px 30px;
+            border-radius: 7px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background: #5045a8;
+        }
+
+        /* Footer */
+
+        footer {
+            background: #17177a;
+            color: white;
+            text-align: center;
+            padding: 22px;
+        }
+
+        /* Dark Mode */
+
+        .dark {
+            background: #151525;
+            color: white;
+        }
+
+        .dark section,
+        .dark #about,
+        .dark #projects {
+            background: #222238;
+        }
+
+        .dark #skills,
+        .dark #contact {
+            background: #292943;
+        }
+
+        .dark .skill-card,
+        .dark .project-card {
+            background: #343450;
+            color: white;
+        }
+
+        .dark h2,
+        .dark .skill-card h3,
+        .dark .project-card h3 {
+            color: #c5b5ff;
+        }
+
+        .dark input,
+        .dark textarea {
+            background: #343450;
+            color: white;
+        }
+
+        /* Mobile Responsive */
+
+        @media (max-width: 700px) {
+
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 6px;
+                font-size: 13px;
+            }
+
+            #home h1 {
+                font-size: 32px;
+            }
+
+            section {
+                padding: 55px 6%;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+
+    <header>
+
+        <h2>Arushi.</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <button onclick="darkMode()">🌙</button>
+
+    </header>
+
+
+    <!-- Home Section -->
+
+    <section id="home">
+
+        <h1>Hi, I'm Arushi Kumari</h1>
+
+        <p>Aspiring Software Engineer | B.Tech CSE Student</p>
+
+        <p>Welcome to my personal portfolio website!</p>
+
+        <a href="#about" class="btn">Explore More</a>
+
+        <a href="#contact" class="btn">Contact Me</a>
+
+    </section>
+
+
+    <!-- About Me Section -->
+
+    <section id="about">
+
+        <h2>About Me</h2>
+
+        <!-- WRITE YOUR INTRODUCTION HERE -->
+
+        <p>
+            Hello! I am Arushi Kumari, a Computer Science
+            and Engineering student at Lovely Professional
+            University.
+
+            I am passionate about technology, programming,
+            web development and artificial intelligence.
+
+            I enjoy learning new skills, participating in
+            hackathons and creating innovative projects.
+        </p>
+
+    </section>
+
+
+    <!-- Skills Section -->
+
+    <section id="skills">
+
+        <h2>My Skills</h2>
+
+        <div class="skill-container">
+
+            <!-- ADD OR EDIT YOUR SKILLS HERE -->
+
+            <div class="skill-card">
+                <h3>HTML</h3>
+                <p>Web Development</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>CSS</h3>
+                <p>Web Designing</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Python</h3>
+                <p>Programming</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>C</h3>
+                <p>Programming</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Java</h3>
+                <p>Programming</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>JavaScript</h3>
+                <p>Web Development</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Projects Section -->
+
+    <section id="projects">
+
+        <h2>My Projects</h2>
+
+        <div class="project-container">
+
+            <div class="project-card">
+
+                <h3>CampusMate</h3>
+
+                <p>
+                    A student productivity website designed
+                    to manage tasks, attendance and daily activities.
+                </p>
+
+            </div>
+
+            <div class="project-card">
+
+                <h3>EduVision AI</h3>
+
+                <p>
+                    An educational technology project
+                    focused on exploring AI-based solutions.
+                </p>
+
+            </div>
+
+            <div class="project-card">
+
+                <h3>My Future Projects</h3>
+
+                <p>
+                    More creative and innovative projects
+                    coming soon!
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contact Me Section -->
+
+    <section id="contact">
+
+        <h2>Contact Me</h2>
+
+        <p>Feel free to connect with me!</p>
+
+        <!-- EDIT YOUR CONTACT DETAILS -->
+
+        <p>Email: arushikumari1905@gmail.com</p>
+
+        <p>
+            LinkedIn:
+            <a href="https://www.linkedin.com/in/arushi-kumari-167777441/"
+               target="_blank">Visit Profile</a>
+        </p>
+
+        <p>
+            GitHub:
+            <a href="https://github.com/arushi1905"
+               target="_blank">Visit GitHub</a>
+        </p>
+
+        <br>
+
+        <form onsubmit="sendMessage(event)">
+
+            <input type="text" id="name"
+                   placeholder="Your Name" required>
+
+            <input type="email" id="email"
+                   placeholder="Your Email" required>
+
+            <textarea id="message"
+                      placeholder="Write your message..."
+                      required></textarea>
+
+            <button type="submit">Send Message</button>
+
+        </form>
+
+    </section>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>©️ 2026 Arushi Kumari | All Rights Reserved</p>
+
+        <p>Designed with ❤️ by Arushi</p>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+
+    <script>
+
+        // Dark Mode
+
+        function darkMode() {
+
+            document.body.classList.toggle("dark");
+
+        }
+
+
+        // Contact Form
+
+        function sendMessage(event) {
+
+            event.preventDefault();
+
+            let name = document.getElementById("name").value;
+            let email = document.getElementById("email").value;
+            let message = document.getElementById("message").value;
+
+            let subject = encodeURIComponent("Portfolio Contact");
+            let body = encodeURIComponent(
+                "Name: " + name +
+                "\nEmail: " + email +
+                "\nMessage: " + message
+            );
+
+            window.location.href =
+                "mailto:arushikumari1905@gmail.com?subject="
+                + subject + "&body=" + body;
+
+        }
+
+    </script>
+
+</body>
+</html>
